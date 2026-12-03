@@ -1,31 +1,34 @@
 ---
-document_id: "university_paleontology_en:_index"
-series_id: "university_paleontology_en:_index"
+document_id: university_paleontology_en:_index
+series_id: university_paleontology_en:_index
 series_part: 2
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "University · Paleontology"
-author: "Stephan Kühn"
-document_type: "Course overview"
-project_name: "Learning Courses"
-course: "Paleontology"
-language: "en"
-group: "Course material"
-study_level: "Bachelor foundations"
-study_role: "Course support"
-categories: ["Education/Learning Courses", "University/Paleontology"]
-keywords: ["Paleontology"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-paleontology-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: University · Paleontology
+author: Stephan Kühn
+document_type: Course overview
+project_name: Learning Courses
+course: Paleontology
+language: en
+group: Course material
+study_level: Bachelor foundations
+study_role: Course support
+categories:
+- Education/Learning Courses
+- University/Paleontology
+keywords:
+- Paleontology
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-paleontology-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – University · Paleontology {#kurseinstieg}
 
 ## Purpose and entry {#S1}
 
-This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Basic biology, geology, percentages and elementary statistics. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 8 modules containing 17 lessons are provided. The course confers no university degree.
+This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Basic biology, geology, percentages and elementary statistics. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 9 modules containing 20 lessons are provided. The course confers no university degree.
 
 ## Modules and lessons {#S2}
 
@@ -85,6 +88,12 @@ Focus: Provenance, accession number, Hypothesis, sampling bias.
 
 - [M8-L1 – Field documentation, collections and data quality](30-M08-L01.md)
 - [M8-L2 – Case study: testing diversity change](30-M08-L02.md)
+
+### M9 – Extension: Microfossils and digital methods {#M9}
+
+- [M9-L1 – Molluscs and ammonites](30-M09-L01.md)
+- [M9-L2 – Foraminifera, radiolarians and microfossils](30-M09-L02.md)
+- [M9-L3 – Digital fossil data and reconstruction](30-M09-L03.md)
 
 ## Course support {#S3}
 

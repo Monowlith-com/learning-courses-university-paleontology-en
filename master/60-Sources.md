@@ -1,24 +1,27 @@
 ---
-document_id: "university_paleontology_en:sources"
-series_id: "university_paleontology_en:_index"
-series_part: 21
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "Sources"
-author: "Stephan Kühn"
-document_type: "Sources"
-project_name: "Learning Courses"
-course: "Paleontology"
-language: "en"
-group: "Course material"
-study_level: "Bachelor foundations"
-study_role: "Course support"
-categories: ["Education/Learning Courses", "University/Paleontology"]
-keywords: ["Sources"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-paleontology-en"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_paleontology_en:sources
+series_id: university_paleontology_en:_index
+series_part: 24
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: Sources
+author: Stephan Kühn
+document_type: Sources
+project_name: Learning Courses
+course: Paleontology
+language: en
+group: Course material
+study_level: Bachelor foundations
+study_role: Course support
+categories:
+- Education/Learning Courses
+- University/Paleontology
+keywords:
+- Sources
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-paleontology-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Sources {#sources}
@@ -45,3 +48,9 @@ Links document the academic orientation used. Examples, calculations and schemat
 - [Paleontological Research Institution, Earth@Home – Geologic Time Scale](<https://earthathome.org/geologic-time-scale/>) · Geological time intervals and selected fossil evidence · Last accessed: 2026-12-02 · [30-M06-L01](30-M06-L01.md), [30-M06-L02](30-M06-L02.md)
 - [Digital Encyclopedia of Ancient Life – 2.2 Building Trees](<https://www.digitalatlasofancientlife.org/learn/systematics/phylogenetics/building-trees/>) · Character data and parsimony methods · Last accessed: 2026-12-02 · [30-M03-L02](30-M03-L02.md)
 - [Digital Atlas of Ancient Life – Trilobita](<https://www.digitalatlasofancientlife.org/trilobita/>) · Trilobite bodies, fossil specimens and morphological features · Last accessed: 2026-12-02 · [30-M05-L01](30-M05-L01.md)
+- [National Park Service – Fossil Mollusks](https://www.nps.gov/articles/000/fossil-mollusks.htm) · Background and further study: Molluscs and ammonites; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L01](30-M09-L01.md)
+- [Natural History Museum – What is an ammonite?](https://www.nhm.ac.uk/discover/what-is-an-ammonite.html) · Background and further study: Molluscs and ammonites; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L01](30-M09-L01.md)
+- [British Geological Survey – Foraminifera](https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/foraminifera/) · Background and further study: Foraminifera, radiolarians and microfossils; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L02](30-M09-L02.md)
+- [Natural History Museum – Foraminifera collection](https://www.nhm.ac.uk/our-science/services/collections/palaeontology/foraminifera.html) · Background and further study: Foraminifera, radiolarians and microfossils; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L02](30-M09-L02.md)
+- [Palaeoverse Workshops – Data Acquisition](https://workshop.palaeoverse.org/2025-CPEG-workshop/03_acquisition/) · Background and further study: Digital fossil data and reconstruction; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L03](30-M09-L03.md)
+- [British Geological Survey – 3D palaeontological and petrological specimen scan data](https://www.data.gov.uk/dataset/dc3b4f47-a5d2-46ff-b554-3e8afbb9c6f6/3d-palaeontological-and-petrological-specimen-scan-data) · Background and further study: Digital fossil data and reconstruction; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L03](30-M09-L03.md)
