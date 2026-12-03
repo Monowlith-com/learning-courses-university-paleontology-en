@@ -1,8 +1,8 @@
 ---
 document_id: university_paleontology_en:study-path
 series_id: university_paleontology_en:_index
-series_part: 23
-document_version: 1.0.1
+series_part: 27
+document_version: 1.0.2
 created: '2026-12-02'
 updated: '2026-12-03'
 title: Study path
@@ -38,6 +38,10 @@ license: CC BY-NC-SA 4.0 International
 - [M8 – Practice, data and research project](30-M08-L01.md) — Complete the exercises before starting the next section.
 
 - [M9 – Extension: Microfossils and digital methods](30-M09-L01.md) — Extend the methods using the worked and applied examples.
+
+- [M10 – Applied methods and research design](30-M10-L01.md) — Field strategy and ichnology are bachelor extensions; isotopes and detection models lead into master-level methods.
+
+**Bridge to master-level study:** Review relative and absolute dating, systematics, percentages, logarithms and probabilities. Complete M7 and M8 independently, then test the models in M10 with your own synthetic data. Advanced geochemistry, statistics and supervised laboratory/field practice remain separate areas of study.
 
 ## Self-assessment {#S2}
 

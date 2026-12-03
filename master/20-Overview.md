@@ -2,7 +2,7 @@
 document_id: university_paleontology_en:_index
 series_id: university_paleontology_en:_index
 series_part: 2
-document_version: 1.0.1
+document_version: 1.0.2
 created: '2026-12-02'
 updated: '2026-12-03'
 title: University · Paleontology
@@ -28,7 +28,7 @@ license: CC BY-NC-SA 4.0 International
 
 ## Purpose and entry {#S1}
 
-This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Basic biology, geology, percentages and elementary statistics. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 9 modules containing 20 lessons are provided. The course confers no university degree.
+This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Basic biology, geology, percentages and elementary statistics. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 10 modules containing 24 lessons are provided. The course confers no university degree.
 
 ## Modules and lessons {#S2}
 
@@ -94,6 +94,13 @@ Focus: Provenance, accession number, Hypothesis, sampling bias.
 - [M9-L1 – Molluscs and ammonites](30-M09-L01.md)
 - [M9-L2 – Foraminifera, radiolarians and microfossils](30-M09-L02.md)
 - [M9-L3 – Digital fossil data and reconstruction](30-M09-L03.md)
+
+### M10 – Applied methods and research design {#M10}
+
+- [M10-L1 – Field strategy, sampling and preparation](30-M10-L01.md)
+- [M10-L2 – Ichnology and fossil behavior](30-M10-L02.md)
+- [M10-L3 – Stable isotopes and paleoclimate](30-M10-L03.md)
+- [M10-L4 – Quantitative research models and detection probability](30-M10-L04.md)
 
 ## Course support {#S3}
 

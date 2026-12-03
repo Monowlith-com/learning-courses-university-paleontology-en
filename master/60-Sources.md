@@ -1,8 +1,8 @@
 ---
 document_id: university_paleontology_en:sources
 series_id: university_paleontology_en:_index
-series_part: 24
-document_version: 1.0.1
+series_part: 28
+document_version: 1.0.2
 created: '2026-12-02'
 updated: '2026-12-03'
 title: Sources
@@ -54,3 +54,10 @@ Links document the academic orientation used. Examples, calculations and schemat
 - [Natural History Museum – Foraminifera collection](https://www.nhm.ac.uk/our-science/services/collections/palaeontology/foraminifera.html) · Background and further study: Foraminifera, radiolarians and microfossils; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L02](30-M09-L02.md)
 - [Palaeoverse Workshops – Data Acquisition](https://workshop.palaeoverse.org/2025-CPEG-workshop/03_acquisition/) · Background and further study: Digital fossil data and reconstruction; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L03](30-M09-L03.md)
 - [British Geological Survey – 3D palaeontological and petrological specimen scan data](https://www.data.gov.uk/dataset/dc3b4f47-a5d2-46ff-b554-3e8afbb9c6f6/3d-palaeontological-and-petrological-specimen-scan-data) · Background and further study: Digital fossil data and reconstruction; original examples and exercises · Last accessed: 2026-12-02 · [30-M09-L03](30-M09-L03.md)
+- [National Park Service – Research Activities](<https://www.nps.gov/pefo/learn/research-activities.htm>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L01](30-M10-L01.md)
+- [National Park Service – Paleontology](<https://www.nps.gov/hafo/learn/paleontology.htm>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L01](30-M10-L01.md)
+- [National Park Service – Trace Fossils](<https://www.nps.gov/subjects/fossils/trace-fossils.htm>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L02](30-M10-L02.md)
+- [NASA – Paleoclimatology: A Record from the Deep](<https://science.nasa.gov/earth/earth-observatory/paleoclimatology-a-record-from-the-deep/>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L03](30-M10-L03.md)
+- [Revisiting Oxygen-18 and Clumped Isotopes in Planktic and Benthic Foraminifera](<https://doi.org/10.1029/2023PA004660>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L03](30-M10-L03.md)
+- [Completeness of the fossil record and the validity of sampling proxies at outcrop level](<https://doi.org/10.1111/j.1475-4983.2012.01149.x>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L04](30-M10-L04.md)
+- [Sampling biases obscure the early diversification of the largest living vertebrate group](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9579763/>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L04](30-M10-L04.md)
