@@ -1,10 +1,10 @@
 ---
 document_id: university_paleontology_en:sources
 series_id: university_paleontology_en:_index
-series_part: 28
-document_version: 1.0.2
+series_part: 38
+document_version: 1.0.6
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Sources
 author: Stephan Kühn
 document_type: Sources
@@ -61,3 +61,28 @@ Links document the academic orientation used. Examples, calculations and schemat
 - [Revisiting Oxygen-18 and Clumped Isotopes in Planktic and Benthic Foraminifera](<https://doi.org/10.1029/2023PA004660>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L03](30-M10-L03.md)
 - [Completeness of the fossil record and the validity of sampling proxies at outcrop level](<https://doi.org/10.1111/j.1475-4983.2012.01149.x>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L04](30-M10-L04.md)
 - [Sampling biases obscure the early diversification of the largest living vertebrate group](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9579763/>) · Scientific background; original example and exercises · Last accessed: 2026-12-03 · [30-M10-L04](30-M10-L04.md)
+- [University of Bristol – MSc Palaeobiology](<https://www.bristol.ac.uk/study/postgraduate/taught/msc-palaeobiology/>) · Programme structure, advanced methods and project · Last accessed: 2026-12-04 · [30-M11-L01](30-M11-L01.md), [30-M11-L02](30-M11-L02.md), [50-Study-Path](50-Study-Path.md), [30-M11-L03](30-M11-L03.md)
+- [Parham et al. – Best practices for justifying fossil calibrations](<https://academic.oup.com/sysbio/article/61/2/346/1647963>) · Indexed article abstract and calibration criteria · Search index consulted; direct full text not verified: 2026-12-04 · [30-M11-L01](30-M11-L01.md)
+- [Guillerme et al. – Disparities in the analysis of morphological disparity](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7423048/>) · Indexed text: disparity metrics and methodological choices · Search index consulted; direct full text not verified: 2026-12-04 · [30-M11-L02](30-M11-L02.md)
+- [University of Bristol – BSc Palaeontology and Evolution](<https://www.bristol.ac.uk/study/undergraduate/2026/palaeontology-evolution/bsc-palaeontology-and-evolution/>) · Programme structure, core and optional units · Last accessed: 2026-12-04 · [50-Study-Path](50-Study-Path.md)
+- [Freie Universität Berlin – MSc Geologie, Paläontologie](<https://www.osa.fu-berlin.de/geologie_msc/studienverlauf/studienverlauf_palaeontologie/index.html>) · Studienverlauf, Schwerpunkt und fachübergreifende Wahlmodule · Last accessed: 2026-12-04 · [50-Study-Path](50-Study-Path.md)
+- [Practical Guide and Review of Fossil Tip-Dating in Phylogenetics](<https://academic.oup.com/sysbio/article/75/1/156/8262818>) · The Fossilized Birth–Death Process; models and age uncertainty · Last accessed: 2026-12-04 · [30-M11-L03](30-M11-L03.md)
+- [geomorph – gpagen reference documentation](<https://rdrr.io/cran/geomorph/src/R/gpagen.r>) · GPA, centroid size, rotation and semilandmarks · Last accessed: 2026-12-04 · [30-M11-L04](30-M11-L04.md)
+- [The Polly Lab – Geometric Morphometrics](<https://www.pollylab.org/courses/geometric-morphometrics>) · Landmark collection and shape analysis · Last accessed: 2026-12-04 · [30-M11-L04](30-M11-L04.md)
+- [OpenStax – College Physics 2e, 9.6 Forces and Torques in Muscles and Joints](<https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints>) · Static torque equilibrium · Last accessed: 2026-12-04 · [30-M12-L01](30-M12-L01.md)
+- [Cranial muscle reconstructions quantify adaptation for high bite forces in Oviraptorosauria](<https://www.nature.com/articles/s41598-022-06910-4>) · Digital reconstruction and comparative biomechanics · Last accessed: 2026-12-04 · [30-M12-L01](30-M12-L01.md)
+- [Stratigraphic paleobiology](<https://www.cambridge.org/core/journals/paleobiology/article/stratigraphic-paleobiology/14399302B35AFE8A0C39422E9023DE3E>) · Sedimentary architecture, facies dependence and sampling · Last accessed: 2026-12-04 · [30-M12-L02](30-M12-L02.md)
+- [Freie Universität Berlin – M.Sc. Geologische Wissenschaften (2017), Modulhandbuch](<https://userpage.fu-berlin.de/~geodyn/geolwiss/mscgeolwiss2017/MScGeolWiss2017_Modulhandbuch.php>) · Facies interpretation module; curriculum orientation (historical regulations) · Last accessed: 2026-12-04 · [30-M12-L02](30-M12-L02.md)
+- [Universität Greifswald – Quaternary Palaeoecology](<https://botanik.uni-greifswald.de/struktur/arbeitsgruppen/moorforschung/lehre/>) · Pollen diagrams, deposition and curriculum orientation · Last accessed: 2026-12-04 · [30-M13-L01](30-M13-L01.md)
+- [Università degli Studi di Milano – Palynology 2026/2027](<https://www.unimi.it/en/education/degree-programme-courses/2027/palynology>) · Pollen records and proxy comparison; Master-level course · Last accessed: 2026-12-04 · [30-M13-L01](30-M13-L01.md)
+- [Pollen-based climate reconstruction techniques for late Quaternary studies](<https://doi.org/10.1016/j.earscirev.2020.103384>) · Productivity, dispersal and limitations of climate reconstruction · Search index consulted; direct full text not verified: 2026-12-04 · [30-M13-L01](30-M13-L01.md)
+- [Dabney, Meyer & Pääbo (2013) – Ancient DNA Damage](<https://cshperspectives.cshlp.org/content/5/7/a012567.full>) · Fragmentation, deamination and mismatches · Last accessed: 2026-12-04 · [30-M13-L02](30-M13-L02.md)
+- [University of Copenhagen – Ancient DNA and Evolution (SGBB20001U, 2026/2027)](<https://kurser.ku.dk/course/sgbb20001u/>) · Restricted Bachelor elective; molecular environmental reconstruction and critical evidence assessment · Last accessed: 2026-12-04 · [30-M13-L02](30-M13-L02.md)
+
+- [Digital Atlas of Ancient Life – Echinodermata](<https://www.digitalatlasofancientlife.org/learn/echinodermata/>) · Morphology and identification; original worked examples · Last accessed: 2026-12-04 · [30-M14-L01](30-M14-L01.md)
+- [Digital Atlas of Ancient Life – Crinoidea](<https://www.digitalatlasofancientlife.org/learn/echinodermata/crinoidea/>) · Morphology and identification; original worked examples · Last accessed: 2026-12-04 · [30-M14-L01](30-M14-L01.md)
+- [Digital Atlas of Ancient Life – Echinoidea](<https://www.digitalatlasofancientlife.org/learn/echinodermata/echinoidea/>) · Morphology and identification; original worked examples · Last accessed: 2026-12-04 · [30-M14-L01](30-M14-L01.md)
+
+- [British Geological Survey – Corals](<https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/corals/>) · Morphology and identification; original worked examples · Last accessed: 2026-12-04 · [30-M14-L02](30-M14-L02.md)
+- [Digital Atlas of Ancient Life – Tabulate corals](<https://www.digitalatlasofancientlife.org/learn/cnidaria/anthozoa/tabulata/>) · Morphology and identification; original worked examples · Last accessed: 2026-12-04 · [30-M14-L02](30-M14-L02.md)
+- [Digital Atlas of Ancient Life – Bryozoa](<https://www.digitalatlasofancientlife.org/learn/bryozoa/>) · Morphology and identification; original worked examples · Last accessed: 2026-12-04 · [30-M14-L02](30-M14-L02.md)

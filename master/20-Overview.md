@@ -2,9 +2,9 @@
 document_id: university_paleontology_en:_index
 series_id: university_paleontology_en:_index
 series_part: 2
-document_version: 1.0.2
+document_version: 1.0.6
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: University · Paleontology
 author: Stephan Kühn
 document_type: Course overview
@@ -28,7 +28,7 @@ license: CC BY-NC-SA 4.0 International
 
 ## Purpose and entry {#S1}
 
-This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Basic biology, geology, percentages and elementary statistics. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 10 modules containing 24 lessons are provided. The course confers no university degree.
+This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Basic biology, geology, percentages and elementary statistics. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 14 modules with 34 lessons are provided. The course confers no university degree.
 
 ## Modules and lessons {#S2}
 
@@ -101,6 +101,29 @@ Focus: Provenance, accession number, Hypothesis, sampling bias.
 - [M10-L2 – Ichnology and fossil behavior](30-M10-L02.md)
 - [M10-L3 – Stable isotopes and paleoclimate](30-M10-L03.md)
 - [M10-L4 – Quantitative research models and detection probability](30-M10-L04.md)
+
+### M11 – Quantitative evolutionary research {#M11}
+
+- [M11-L1 – Fossil calibration and molecular clocks](30-M11-L01.md)
+- [M11-L2 – Morphospace and morphological disparity](30-M11-L02.md)
+
+- [M11-L3 – Bayesian phylogenetics and fossil tips](30-M11-L03.md)
+- [M11-L4 – Geometric morphometrics and Procrustes analysis](30-M11-L04.md)
+
+### M12 – Function and habitats of fossil organisms {#M12}
+
+- [M12-L1 – Fossil biomechanics and jaw levers](30-M12-L01.md)
+- [M12-L2 – Facies, depositional sequences and fossil assemblages](30-M12-L02.md)
+
+### M13 – Quaternary archives and molecular palaeobiology {#M13}
+
+- [M13-L1 – Quaternary pollen archives and quantitative vegetation reconstruction](30-M13-L01.md)
+- [M13-L2 – Palaeogenetics, DNA preservation and evidence assessment](30-M13-L02.md)
+
+### M14 – Systematics of marine invertebrates {#M14}
+
+- [M14-L1 – Echinoderms: skeletal characters and preservation bias](30-M14-L01.md)
+- [M14-L2 – Corals, bryozoans and fossil carbonate assemblages](30-M14-L02.md)
 
 ## Course support {#S3}
 

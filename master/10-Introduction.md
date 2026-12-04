@@ -2,9 +2,9 @@
 document_id: "university_paleontology_en:introduction"
 series_id: "university_paleontology_en:_index"
 series_part: 1
-document_version: "1.0.0"
+document_version: "1.0.1"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Introduction to Paleontology"
 author: "Stephan Kühn"
 document_type: "Introduction"
@@ -45,7 +45,7 @@ Record context, scale, bed relationships and preservation before interpretation.
 
 ## Applications {#S6}
 
-Short-ranging widespread index fossils help assign strata. Fossil plant communities, microorganisms and sediments contribute to reconstruction of past climates. Museum collections preserve specimens and provenance for later review. Comparisons of crises and recovery require control of temporal resolution and preservation filters.
+Index fossils with a short stratigraphic range and wide geographic distribution help correlate strata. What matters is the time span in which the taxon occurred, not the lifespan of an individual organism. Fossil plant communities, microorganisms and sediments contribute to reconstruction of past climates. Museum collections preserve specimens and provenance for later review. Comparisons of crises and recovery require control of temporal resolution and preservation filters.
 
 ## Relations to neighboring fields {#S7}
 
